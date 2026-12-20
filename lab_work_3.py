@@ -10,7 +10,7 @@ def Stud_Info(names, scores):
     for i in range(0, len(names)):
         if scores[i] < 51:
             print(f"{names[i]} failed")
-        elif scores[i] >= 51 and scores[i]<90:
+        elif scores[i] >= 51 and scores[i] < 90:
             print(f"{names[i]} passed")
         else:
             print(f"{names[i]} passed with a very high score")
